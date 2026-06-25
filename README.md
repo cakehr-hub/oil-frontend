@@ -1,6 +1,6 @@
 ﻿# 油田作业管理系统 - 前端
 
-基于 Vue 3 + Element Plus + ECharts 的油田作业可视化界面。
+基于 Vue 3 + Element Plus + ECharts 的油田作业可视化界面。A visualization interface for oilfield operations based on Vue 3, Element Plus, and ECharts.
 
 ## 技术栈
 - **框架**：Vue 3 (Composition API)
@@ -27,4 +27,9 @@ pm run dev
 4. 浏览器访问 http://localhost:5173，默认账号 dmin / 123456
 
 ## 项目结构
-src/ 下包含 pi/、components/、iews/、layout/、outer/ 等目录。
+src/ 下包含 pi/、components/、iews/、layout/、
+outer/ 等目录。
+###  数据库准备
+
+1. 安装 SQL Server，创建一个名为 `zyxt` 的数据库。
+2. 执行项目根目录下的 `docs/init.sql`（如果已提供）或从 SSMS 运行完整的建库脚本。
